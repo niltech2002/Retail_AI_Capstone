@@ -1,6 +1,9 @@
 # ==================== Imports ====================
  
 import streamlit as st
+
+#from services.ai_service import recommend_products
+from rag.chain import get_rag_response
  
  
 # ==================== Search Section ====================
@@ -44,11 +47,11 @@ def render_search():
         price = st.selectbox(
             "💲 Price Range",
             [
-                "All Prices",
-                "$0 - $100",
-                "$100 - $500",
-                "$500 - $1000",
-                "$1000+",
+               "All Prices",
+                "₹0 - ₹25,000",
+                "₹25,000 - ₹50,000",
+                "₹50,000 - ₹1,00,000",
+                "₹1,00,000+"
             ],
         )
  
@@ -67,11 +70,30 @@ def render_search():
  
     # Search Button
  
-    if st.button("🚀 Search Products", use_container_width=True):
+    if st.button("Search Products", use_container_width=True):
  
         if search.strip():
  
-            st.success(f"Searching for **{search}**...")
+            with st.spinner("Searching products..."):
+ 
+                # response = recommend_products(
+                #     product=search,
+                #     category=category,
+                #     rating=rating,
+                #     price=price,
+                # )
+
+                query = f"""
+                Product: {search}
+                Category: {category}
+                Price: {price}
+                Rating: {rating}
+                """
+ 
+                response = get_rag_response(query)
+ 
+            st.success("Recommendations Generated!")
+            st.markdown(response)
  
         else:
  

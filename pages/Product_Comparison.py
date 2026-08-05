@@ -1,102 +1,72 @@
 import streamlit as st
+from services.ai_service import compare_products
  
-st.set_page_config(page_title="Product Comparison", page_icon="⚖️")
+st.set_page_config(
+    page_title="Product Comparison"
+    )
  
-# ==================== Page Title ====================
+# ==========================
+# Page Title
+# ==========================
  
-st.title("⚖️ Product Comparison")
-st.write("Compare two products side-by-side to make better purchasing decisions.")
+st.title("Product Comparison")
+st.write("Compare any two products side-by-side to make better purchasing decisions.")
  
 st.divider()
  
-# ==================== Product Selection ====================
+# ==========================
+# Product Inputs
+# ==========================
  
 col1, col2 = st.columns(2)
  
 with col1:
-    product1 = st.selectbox(
-        "📦 Select Product 1",
-        [
-            "Select Product",
-            "Product A",
-            "Product B",
-            "Product C",
-            "Product D"
-        ]
+    product1 = st.text_input(
+        "Product 1",
+        placeholder="e.g. iPhone 16 Pro"
     )
  
 with col2:
-    product2 = st.selectbox(
-        "📦 Select Product 2",
-        [
-            "Select Product",
-            "Product A",
-            "Product B",
-            "Product C",
-            "Product D"
-        ]
+    product2 = st.text_input(
+        "Product 2",
+        placeholder="e.g. Samsung Galaxy S25"
     )
  
-st.button("⚖️ Compare Products", use_container_width=True)
+# ==========================
+# Compare Button
+# ==========================
+ 
+if st.button("Compare Products", use_container_width=True):
+ 
+    if not product1 or not product2:
+        st.warning("Please enter both product names.")
+    else:
+        with st.spinner("Comparing products..."):
+ 
+            response = compare_products(
+                product1=product1,
+                product2=product2
+            )
+ 
+        st.success("Comparison Generated!")
+        st.markdown(response)
  
 st.divider()
  
-# ==================== Product Overview ====================
+# ==========================
+# Sample Comparisons
+# ==========================
+ 
+st.subheader("Try Comparing")
  
 col1, col2 = st.columns(2)
  
 with col1:
-    with st.container(border=True):
-        st.image("https://placehold.co/300x200")
-        st.subheader("Product A")
-        st.write("⭐ Rating: 4.6")
-        st.write("💰 Price: ₹24,999")
-        st.write("🏷️ Brand: Example Brand")
+    st.button("iPhone 16 Pro vs Samsung Galaxy S25")
  
 with col2:
-    with st.container(border=True):
-        st.image("https://placehold.co/300x200")
-        st.subheader("Product B")
-        st.write("⭐ Rating: 4.4")
-        st.write("💰 Price: ₹21,999")
-        st.write("🏷️ Brand: Example Brand")
- 
-st.divider()
- 
-# ==================== Comparison Table ====================
- 
-st.subheader("📊 Feature Comparison")
- 
-comparison_data = {
-    "Feature": [
-        "Price",
-        "Rating",
-        "Brand",
-        "Category",
-        "Availability"
-    ],
-    "Product A": [
-        "₹24,999",
-        "4.6 ⭐",
-        "Brand X",
-        "Electronics",
-        "In Stock"
-    ],
-    "Product B": [
-        "₹21,999",
-        "4.4 ⭐",
-        "Brand Y",
-        "Electronics",
-        "In Stock"
-    ]
-}
- 
-st.table(comparison_data)
- 
-st.divider()
- 
-# ==================== Backend Integration ====================
+    st.button("MacBook Air M4 vs Dell XPS 13")
  
 st.info(
-    "🚧 Product comparison data will be displayed here after integrating the backend recommendation and product database."
+    "Enter any two products above and click Compare Products to generate an AI-powered comparison."
 )

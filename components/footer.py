@@ -20,9 +20,12 @@ def render_footer():
     with col2:
         st.markdown("### 📌 Quick Links")
         st.write("🏠 Home")
-        st.write("🔍 Search")
-        st.write("📊 Dashboard")
-        st.write("🤖 AI Assistant")
+        if st.button("🔍 Search",key="footer_search"):
+            st.switch_page("pages/Product_Recommendation.py")
+        if st.button("📊 Dashboard",key="footer_dashboard"):
+            st.switch_page("pages/Customer_Insights.py")
+        if st.button("🤖 AI Assistant",key="footer_ai"):
+            st.switch_page("pages/Ask_AI.py")
  
     with col3:
         st.markdown("### 👨‍💻 Developed By")

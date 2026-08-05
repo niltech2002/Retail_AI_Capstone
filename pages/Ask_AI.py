@@ -1,5 +1,9 @@
 import streamlit as st
  
+from services.ai_service import ask_ai
+ 
+ 
+ 
 st.set_page_config(page_title="Ask AI", page_icon="🤖")
  
 # ==================== Page Title ====================
@@ -27,8 +31,17 @@ with st.chat_message("assistant"):
 st.divider()
  
 # ==================== User Input ====================
+question = st.text_area(
+    "Ask your question",
+    placeholder="e.g. Which laptop is best under ₹50,000?"
+) 
+
+if st.button("Ask AI", use_container_width=True):
+    with st.spinner("Thinking..."):
+        response = ask_ai(question)
  
-st.chat_input("Ask anything about products...")
+    st.success("Response Generated!")
+    st.markdown(response)
  
 st.divider()
  
@@ -52,9 +65,9 @@ st.divider()
  
 # ==================== Backend Integration ====================
  
-st.info(
-    "🚧 This chat interface will be connected to the LangGraph + RAG pipeline by the AI team."
-)
+#st.info(
+ #   "🚧 This chat interface will be connected to the LangGraph + RAG pipeline by the AI team."
+#)
  
 
  

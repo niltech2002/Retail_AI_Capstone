@@ -1,0 +1,501 @@
+Review_ID,Customer_Name,Product_Name,Rating,Review,Sentiment,Verified_Purchase,Review_Date
+1,Priya,Boat Headphones,5,Very comfortable to use. Heating during heavy usage.,Positive,Yes,2025-04-04
+2,Arjun,Lenovo Laptop,5,Excellent product. Battery drains a bit faster.,Positive,No,2025-07-11
+3,Amit,Adidas Shoes,4,Excellent product. Packaging could be better.,Positive,No,2025-05-11
+4,Karan,Puma Shoes,4,Worth the money. Battery drains a bit faster.,Positive,Yes,2025-12-01
+5,Karan,Asus Laptop,5,Performance exceeded expectations. Expected better accessories.,Positive,Yes,2025-06-04
+6,Aditya,Boat Headphones,4,Excellent product. Customer support could improve.,Positive,Yes,2025-12-28
+7,Anjali,Samsung TV,4,Very comfortable to use. Customer support could improve.,Positive,Yes,2025-06-25
+8,Kabir,Apple Watch,5,Amazing quality. Battery drains a bit faster.,Positive,Yes,2025-02-08
+9,Neha,HP Laptop,5,Performance exceeded expectations. Delivery was delayed.,Positive,No,2025-07-03
+10,Amit,Sony Headphones,5,Premium build quality. Expected better accessories.,Positive,No,2025-05-05
+11,Anjali,Boat Headphones,4,Very satisfied. Price is slightly high.,Positive,No,2025-10-14
+12,Rohit,Nikon Camera,5,Performance exceeded expectations. Delivery was delayed.,Positive,Yes,2025-06-07
+13,Riya,Galaxy Watch,5,Very satisfied. Packaging could be better.,Positive,Yes,2025-03-03
+14,Sanjana,Adidas Shoes,5,Very satisfied. Battery drains a bit faster.,Positive,Yes,2025-08-24
+15,Arjun,LG TV,4,Performance exceeded expectations. Customer support could improve.,Positive,No,2025-03-14
+16,Pooja,Adidas Shoes,4,Premium build quality. Customer support could improve.,Positive,No,2025-12-05
+17,Amit,OnePlus Smartphone,4,Worth the money. Software updates are slow.,Positive,No,2025-02-05
+18,Karan,HP Laptop,4,Premium build quality. Expected better accessories.,Positive,No,2025-08-23
+19,Karan,Adidas Shoes,4,Very comfortable to use. Battery drains a bit faster.,Positive,Yes,2025-11-05
+20,Amit,Canon Camera,5,Excellent product. Delivery was delayed.,Positive,Yes,2025-01-13
+21,Anjali,Samsung Smartphone,4,Excellent product. Expected better accessories.,Positive,Yes,2025-08-21
+22,Varun,Galaxy Watch,5,Very comfortable to use. Packaging could be better.,Positive,Yes,2025-04-21
+23,Anjali,Canon Camera,4,Battery backup is excellent. Customer support could improve.,Positive,Yes,2025-04-12
+24,Varun,Galaxy Watch,4,Very comfortable to use. Heating during heavy usage.,Positive,Yes,2025-10-11
+25,Rahul,Adidas Shoes,5,Very satisfied. Heating during heavy usage.,Positive,No,2025-02-08
+26,Ishita,Canon Camera,4,Premium build quality. Price is slightly high.,Positive,No,2025-02-20
+27,Riya,Apple Smartphone,4,Super fast delivery. Heating during heavy usage.,Positive,Yes,2025-05-20
+28,Ishita,LG TV,5,Battery backup is excellent. Packaging could be better.,Positive,Yes,2025-07-05
+29,Sanjana,Sony Headphones,5,Very satisfied. Customer support could improve.,Positive,Yes,2025-06-24
+30,Aditya,Apple Watch,4,Amazing quality. Delivery was delayed.,Positive,Yes,2025-02-26
+31,Ishita,Canon Camera,4,Excellent product. Software updates are slow.,Positive,No,2025-02-28
+32,Aditya,Adidas Shoes,5,Very comfortable to use. Software updates are slow.,Positive,No,2025-03-22
+33,Ishita,Puma Shoes,3,Worth the money. Customer support could improve.,Neutral,No,2025-02-06
+34,Riya,Adidas Shoes,4,Super fast delivery. Battery drains a bit faster.,Positive,Yes,2025-11-24
+35,Priya,Apple Watch,5,Battery backup is excellent. Price is slightly high.,Positive,No,2025-09-02
+36,Anjali,Apple Smartphone,4,Super fast delivery. Heating during heavy usage.,Positive,Yes,2025-08-04
+37,Aisha,OnePlus Smartphone,4,Worth the money. Customer support could improve.,Positive,No,2025-09-02
+38,Kabir,Canon Camera,3,Premium build quality. Battery drains a bit faster.,Neutral,Yes,2025-06-19
+39,Rahul,Samsung Smartphone,4,Performance exceeded expectations. Software updates are slow.,Positive,Yes,2025-05-21
+40,Riya,Boat Headphones,5,Worth the money. Price is slightly high.,Positive,No,2025-03-01
+41,Rahul,Acer Laptop,5,Premium build quality. Expected better accessories.,Positive,No,2025-07-05
+42,Ishita,Nike Shoes,5,Amazing quality. Delivery was delayed.,Positive,No,2025-01-17
+43,Nikhil,Samsung Smartphone,5,Premium build quality. Customer support could improve.,Positive,Yes,2025-04-11
+44,Priya,Apple Watch,3,Worth the money. Expected better accessories.,Neutral,Yes,2025-06-03
+45,Amit,Adidas Shoes,4,Highly recommended. Delivery was delayed.,Positive,No,2025-06-12
+46,Kabir,HP Laptop,5,Worth the money. Price is slightly high.,Positive,No,2025-08-18
+47,Ishita,Boat Headphones,3,Excellent product. Customer support could improve.,Neutral,Yes,2025-06-07
+48,Neha,Acer Laptop,4,Very comfortable to use. Software updates are slow.,Positive,Yes,2025-05-02
+49,Sneha,Asus Laptop,5,Performance exceeded expectations. Delivery was delayed.,Positive,No,2025-02-27
+50,Arjun,Sony Headphones,4,Very comfortable to use. Price is slightly high.,Positive,Yes,2025-03-26
+51,Sneha,HP Laptop,5,Highly recommended. Battery drains a bit faster.,Positive,No,2025-12-02
+52,Rahul,Canon Camera,5,Super fast delivery. Battery drains a bit faster.,Positive,No,2025-11-05
+53,Priya,Acer Laptop,5,Worth the money. Battery drains a bit faster.,Positive,Yes,2025-08-03
+54,Aisha,Samsung Smartphone,4,Super fast delivery. Packaging could be better.,Positive,No,2025-03-05
+55,Rohit,Nikon Camera,4,Battery backup is excellent. Packaging could be better.,Positive,Yes,2025-05-21
+56,Rahul,Galaxy Watch,5,Very satisfied. Price is slightly high.,Positive,No,2025-01-05
+57,Sanjana,Acer Laptop,5,Very satisfied. Software updates are slow.,Positive,Yes,2025-05-04
+58,Rohit,Sony Headphones,5,Amazing quality. Delivery was delayed.,Positive,Yes,2025-02-12
+59,Rohit,HP Laptop,4,Worth the money. Battery drains a bit faster.,Positive,Yes,2025-06-20
+60,Nikhil,Samsung TV,5,Battery backup is excellent. Heating during heavy usage.,Positive,No,2025-10-03
+61,Neha,Galaxy Watch,4,Worth the money. Packaging could be better.,Positive,Yes,2025-09-09
+62,Karan,Apple Watch,5,Battery backup is excellent. Heating during heavy usage.,Positive,Yes,2025-04-18
+63,Aisha,Samsung TV,4,Very satisfied. Customer support could improve.,Positive,Yes,2025-07-27
+64,Priya,Adidas Shoes,5,Highly recommended. Delivery was delayed.,Positive,Yes,2025-03-08
+65,Sneha,Lenovo Laptop,5,Premium build quality. Heating during heavy usage.,Positive,No,2025-08-12
+66,Rahul,Canon Camera,5,Amazing quality. Customer support could improve.,Positive,No,2025-09-05
+67,Rahul,Apple Smartphone,5,Premium build quality. Heating during heavy usage.,Positive,No,2025-04-11
+68,Neha,Nikon Camera,5,Very satisfied. Customer support could improve.,Positive,No,2025-06-28
+69,Ishita,OnePlus Smartphone,5,Very comfortable to use. Delivery was delayed.,Positive,Yes,2025-08-12
+70,Neha,Apple Smartphone,4,Very comfortable to use. Expected better accessories.,Positive,No,2025-11-24
+71,Kabir,Apple Smartphone,5,Worth the money. Heating during heavy usage.,Positive,No,2025-11-10
+72,Anjali,Apple Watch,4,Performance exceeded expectations. Packaging could be better.,Positive,No,2025-11-10
+73,Priya,Samsung TV,5,Very satisfied. Delivery was delayed.,Positive,No,2025-08-23
+74,Meera,Nike Shoes,4,Amazing quality. Battery drains a bit faster.,Positive,No,2025-05-28
+75,Varun,Apple Smartphone,4,Battery backup is excellent. Customer support could improve.,Positive,Yes,2025-05-15
+76,Karan,Dell Laptop,4,Very comfortable to use. Heating during heavy usage.,Positive,No,2025-10-11
+77,Rahul,OnePlus Smartphone,3,Battery backup is excellent. Packaging could be better.,Neutral,No,2025-02-15
+78,Aisha,LG TV,5,Super fast delivery. Software updates are slow.,Positive,No,2025-07-20
+79,Aditya,Samsung TV,5,Excellent product. Heating during heavy usage.,Positive,Yes,2025-09-18
+80,Neha,Nike Shoes,4,Performance exceeded expectations. Price is slightly high.,Positive,Yes,2025-11-27
+81,Varun,Samsung TV,5,Performance exceeded expectations. Software updates are slow.,Positive,No,2025-09-21
+82,Sanjana,Asus Laptop,5,Very comfortable to use. Delivery was delayed.,Positive,No,2025-01-26
+83,Pooja,Apple Smartphone,5,Premium build quality. Customer support could improve.,Positive,No,2025-04-02
+84,Karan,Samsung Smartphone,3,Premium build quality. Delivery was delayed.,Neutral,Yes,2025-12-15
+85,Priya,Samsung TV,5,Very comfortable to use. Price is slightly high.,Positive,Yes,2025-08-03
+86,Arjun,Puma Shoes,4,Amazing quality. Customer support could improve.,Positive,No,2025-01-02
+87,Neha,HP Laptop,5,Excellent product. Price is slightly high.,Positive,Yes,2025-12-11
+88,Amit,JBL Speaker,5,Performance exceeded expectations. Price is slightly high.,Positive,No,2025-07-28
+89,Vikram,Canon Camera,4,Highly recommended. Expected better accessories.,Positive,No,2025-12-11
+90,Varun,Galaxy Watch,3,Battery backup is excellent. Delivery was delayed.,Neutral,Yes,2025-01-05
+91,Anjali,Boat Headphones,4,Amazing quality. Packaging could be better.,Positive,Yes,2025-02-03
+92,Neha,Galaxy Watch,5,Amazing quality. Packaging could be better.,Positive,Yes,2025-05-23
+93,Ishita,Nikon Camera,4,Worth the money. Delivery was delayed.,Positive,No,2025-09-25
+94,Amit,HP Laptop,4,Premium build quality. Delivery was delayed.,Positive,Yes,2025-07-13
+95,Ishita,Adidas Shoes,5,Very satisfied. Packaging could be better.,Positive,No,2025-03-01
+96,Rahul,Galaxy Watch,4,Performance exceeded expectations. Battery drains a bit faster.,Positive,Yes,2025-04-08
+97,Arjun,Nikon Camera,4,Battery backup is excellent. Heating during heavy usage.,Positive,Yes,2025-08-05
+98,Rahul,Nikon Camera,5,Amazing quality. Packaging could be better.,Positive,No,2025-10-28
+99,Varun,Apple Smartphone,4,Very satisfied. Expected better accessories.,Positive,No,2025-09-19
+100,Sneha,LG TV,5,Highly recommended. Battery drains a bit faster.,Positive,No,2025-01-28
+101,Amit,LG TV,4,Very satisfied. Delivery was delayed.,Positive,No,2025-10-04
+102,Aditya,Nikon Camera,5,Excellent product. Battery drains a bit faster.,Positive,No,2025-07-10
+103,Rohit,Acer Laptop,5,Premium build quality. Price is slightly high.,Positive,No,2025-05-15
+104,Meera,Sony Headphones,5,Premium build quality. Heating during heavy usage.,Positive,Yes,2025-10-19
+105,Anjali,Puma Shoes,5,Performance exceeded expectations. Heating during heavy usage.,Positive,No,2025-12-11
+106,Anjali,Galaxy Watch,3,Excellent product. Battery drains a bit faster.,Neutral,No,2025-02-10
+107,Aditya,Adidas Shoes,5,Very comfortable to use. Software updates are slow.,Positive,No,2025-02-16
+108,Priya,JBL Speaker,5,Amazing quality. Software updates are slow.,Positive,Yes,2025-06-27
+109,Riya,Apple Watch,3,Battery backup is excellent. Heating during heavy usage.,Neutral,Yes,2025-09-25
+110,Amit,Sony Headphones,5,Excellent product. Battery drains a bit faster.,Positive,No,2025-01-22
+111,Aditya,Puma Shoes,4,Excellent product. Heating during heavy usage.,Positive,No,2025-04-10
+112,Aditya,Asus Laptop,5,Highly recommended. Heating during heavy usage.,Positive,Yes,2025-08-07
+113,Aditya,Acer Laptop,4,Battery backup is excellent. Price is slightly high.,Positive,No,2025-02-09
+114,Riya,OnePlus Smartphone,5,Performance exceeded expectations. Delivery was delayed.,Positive,Yes,2025-08-24
+115,Aditya,Galaxy Watch,5,Battery backup is excellent. Packaging could be better.,Positive,Yes,2025-11-07
+116,Anjali,HP Laptop,5,Battery backup is excellent. Heating during heavy usage.,Positive,No,2025-05-22
+117,Karan,Dell Laptop,4,Excellent product. Battery drains a bit faster.,Positive,No,2025-10-06
+118,Arjun,OnePlus Smartphone,4,Performance exceeded expectations. Heating during heavy usage.,Positive,Yes,2025-10-20
+119,Rahul,Nikon Camera,3,Highly recommended. Delivery was delayed.,Neutral,No,2025-09-21
+120,Sanjana,Dell Laptop,5,Worth the money. Packaging could be better.,Positive,No,2025-03-20
+121,Aditya,Lenovo Laptop,5,Super fast delivery. Expected better accessories.,Positive,Yes,2025-11-19
+122,Varun,Asus Laptop,4,Battery backup is excellent. Packaging could be better.,Positive,No,2025-02-21
+123,Vikram,Canon Camera,5,Very comfortable to use. Battery drains a bit faster.,Positive,Yes,2025-09-19
+124,Nikhil,Puma Shoes,3,Excellent product. Heating during heavy usage.,Neutral,No,2025-09-26
+125,Sanjana,Apple Smartphone,4,Premium build quality. Price is slightly high.,Positive,Yes,2025-06-28
+126,Sneha,Canon Camera,3,Amazing quality. Price is slightly high.,Neutral,No,2025-03-25
+127,Priya,Puma Shoes,3,Super fast delivery. Expected better accessories.,Neutral,No,2025-05-26
+128,Vikram,Lenovo Laptop,4,Excellent product. Battery drains a bit faster.,Positive,No,2025-05-25
+129,Aisha,Adidas Shoes,4,Very comfortable to use. Delivery was delayed.,Positive,Yes,2025-08-26
+130,Meera,Samsung Smartphone,3,Premium build quality. Price is slightly high.,Neutral,Yes,2025-06-05
+131,Ishita,OnePlus Smartphone,4,Excellent product. Price is slightly high.,Positive,No,2025-02-22
+132,Rohit,Dell Laptop,4,Battery backup is excellent. Battery drains a bit faster.,Positive,Yes,2025-01-26
+133,Rahul,Samsung Smartphone,5,Very comfortable to use. Packaging could be better.,Positive,No,2025-02-05
+134,Priya,Sony Headphones,4,Very satisfied. Software updates are slow.,Positive,No,2025-11-11
+135,Neha,Acer Laptop,4,Worth the money. Delivery was delayed.,Positive,No,2025-04-07
+136,Anjali,Boat Headphones,4,Performance exceeded expectations. Packaging could be better.,Positive,Yes,2025-11-28
+137,Varun,Puma Shoes,5,Super fast delivery. Expected better accessories.,Positive,No,2025-02-09
+138,Arjun,Apple Watch,4,Amazing quality. Software updates are slow.,Positive,No,2025-06-28
+139,Kabir,Dell Laptop,3,Premium build quality. Software updates are slow.,Neutral,No,2025-08-03
+140,Aisha,HP Laptop,4,Premium build quality. Software updates are slow.,Positive,Yes,2025-02-05
+141,Priya,LG TV,3,Performance exceeded expectations. Expected better accessories.,Neutral,Yes,2025-04-21
+142,Amit,Puma Shoes,4,Very comfortable to use. Expected better accessories.,Positive,Yes,2025-12-25
+143,Aisha,Nike Shoes,4,Battery backup is excellent. Software updates are slow.,Positive,Yes,2025-01-23
+144,Nikhil,Apple Watch,3,Very comfortable to use. Battery drains a bit faster.,Neutral,No,2025-11-13
+145,Priya,Samsung Smartphone,5,Premium build quality. Customer support could improve.,Positive,Yes,2025-10-21
+146,Meera,HP Laptop,3,Performance exceeded expectations. Price is slightly high.,Neutral,No,2025-06-28
+147,Arjun,Sony Headphones,4,Battery backup is excellent. Price is slightly high.,Positive,Yes,2025-10-24
+148,Pooja,Nikon Camera,4,Worth the money. Price is slightly high.,Positive,No,2025-03-12
+149,Aditya,Boat Headphones,4,Very satisfied. Customer support could improve.,Positive,Yes,2025-03-15
+150,Aisha,LG TV,3,Worth the money. Packaging could be better.,Neutral,No,2025-09-12
+151,Kabir,Samsung TV,3,Performance exceeded expectations. Heating during heavy usage.,Neutral,Yes,2025-02-26
+152,Meera,Samsung Smartphone,5,Excellent product. Software updates are slow.,Positive,Yes,2025-01-22
+153,Pooja,Asus Laptop,4,Super fast delivery. Customer support could improve.,Positive,No,2025-01-28
+154,Aditya,Galaxy Watch,4,Performance exceeded expectations. Battery drains a bit faster.,Positive,Yes,2025-11-23
+155,Arjun,Galaxy Watch,3,Highly recommended. Customer support could improve.,Neutral,No,2025-01-10
+156,Sneha,Lenovo Laptop,3,Amazing quality. Expected better accessories.,Neutral,No,2025-01-25
+157,Riya,Nike Shoes,3,Very satisfied. Software updates are slow.,Neutral,Yes,2025-12-23
+158,Sneha,Canon Camera,5,Amazing quality. Heating during heavy usage.,Positive,No,2025-03-21
+159,Neha,Samsung TV,5,Very satisfied. Packaging could be better.,Positive,Yes,2025-01-22
+160,Rohit,Lenovo Laptop,5,Very satisfied. Price is slightly high.,Positive,No,2025-01-19
+161,Sanjana,Samsung Smartphone,3,Amazing quality. Heating during heavy usage.,Neutral,No,2025-12-26
+162,Arjun,Nike Shoes,5,Battery backup is excellent. Delivery was delayed.,Positive,No,2025-11-07
+163,Pooja,OnePlus Smartphone,3,Premium build quality. Software updates are slow.,Neutral,Yes,2025-05-03
+164,Aisha,LG TV,3,Very satisfied. Battery drains a bit faster.,Neutral,Yes,2025-03-25
+165,Nikhil,Samsung TV,4,Battery backup is excellent. Battery drains a bit faster.,Positive,No,2025-12-13
+166,Sanjana,Nike Shoes,4,Premium build quality. Packaging could be better.,Positive,No,2025-02-09
+167,Vikram,LG TV,3,Very satisfied. Heating during heavy usage.,Neutral,Yes,2025-06-06
+168,Sanjana,Galaxy Watch,4,Super fast delivery. Expected better accessories.,Positive,No,2025-11-23
+169,Pooja,OnePlus Smartphone,4,Super fast delivery. Expected better accessories.,Positive,No,2025-05-26
+170,Anjali,JBL Speaker,5,Highly recommended. Packaging could be better.,Positive,No,2025-01-08
+171,Rohit,Dell Laptop,5,Excellent product. Customer support could improve.,Positive,Yes,2025-12-03
+172,Pooja,JBL Speaker,3,Amazing quality. Customer support could improve.,Neutral,No,2025-05-05
+173,Aditya,Adidas Shoes,5,Highly recommended. Software updates are slow.,Positive,No,2025-08-04
+174,Rahul,JBL Speaker,4,Excellent product. Delivery was delayed.,Positive,Yes,2025-07-06
+175,Neha,Galaxy Watch,3,Amazing quality. Battery drains a bit faster.,Neutral,Yes,2025-12-21
+176,Pooja,Canon Camera,4,Performance exceeded expectations. Customer support could improve.,Positive,Yes,2025-08-07
+177,Nikhil,JBL Speaker,4,Battery backup is excellent. Packaging could be better.,Positive,No,2025-01-13
+178,Aditya,Puma Shoes,5,Very comfortable to use. Expected better accessories.,Positive,No,2025-10-26
+179,Pooja,Boat Headphones,5,Battery backup is excellent. Packaging could be better.,Positive,No,2025-03-24
+180,Riya,Galaxy Watch,4,Excellent product. Packaging could be better.,Positive,Yes,2025-07-10
+181,Pooja,Puma Shoes,5,Performance exceeded expectations. Customer support could improve.,Positive,Yes,2025-01-27
+182,Riya,Boat Headphones,4,Very comfortable to use. Price is slightly high.,Positive,Yes,2025-01-18
+183,Aditya,Boat Headphones,4,Premium build quality. Delivery was delayed.,Positive,Yes,2025-05-19
+184,Rohit,Adidas Shoes,4,Performance exceeded expectations. Price is slightly high.,Positive,Yes,2025-11-21
+185,Nikhil,Adidas Shoes,5,Super fast delivery. Delivery was delayed.,Positive,Yes,2025-08-22
+186,Amit,OnePlus Smartphone,5,Amazing quality. Packaging could be better.,Positive,Yes,2025-06-12
+187,Rahul,Asus Laptop,5,Premium build quality. Customer support could improve.,Positive,No,2025-10-03
+188,Karan,Acer Laptop,4,Premium build quality. Battery drains a bit faster.,Positive,Yes,2025-05-12
+189,Vikram,Galaxy Watch,3,Super fast delivery. Delivery was delayed.,Neutral,No,2025-09-12
+190,Aditya,Asus Laptop,4,Highly recommended. Price is slightly high.,Positive,No,2025-12-07
+191,Aditya,Canon Camera,5,Very satisfied. Expected better accessories.,Positive,No,2025-09-21
+192,Varun,Galaxy Watch,3,Performance exceeded expectations. Heating during heavy usage.,Neutral,No,2025-06-07
+193,Amit,Canon Camera,5,Highly recommended. Customer support could improve.,Positive,No,2025-11-27
+194,Neha,Adidas Shoes,4,Amazing quality. Customer support could improve.,Positive,Yes,2025-09-16
+195,Rohit,Apple Watch,4,Excellent product. Delivery was delayed.,Positive,Yes,2025-11-21
+196,Priya,Asus Laptop,3,Worth the money. Price is slightly high.,Neutral,No,2025-08-20
+197,Neha,Lenovo Laptop,4,Amazing quality. Heating during heavy usage.,Positive,Yes,2025-07-07
+198,Sneha,Apple Watch,4,Amazing quality. Price is slightly high.,Positive,Yes,2025-05-14
+199,Anjali,Canon Camera,5,Amazing quality. Expected better accessories.,Positive,Yes,2025-02-26
+200,Rahul,Dell Laptop,5,Excellent product. Packaging could be better.,Positive,No,2025-05-16
+201,Priya,JBL Speaker,3,Worth the money. Battery drains a bit faster.,Neutral,No,2025-05-27
+202,Pooja,LG TV,3,Very comfortable to use. Software updates are slow.,Neutral,No,2025-06-09
+203,Vikram,OnePlus Smartphone,4,Amazing quality. Packaging could be better.,Positive,Yes,2025-02-16
+204,Amit,Sony Headphones,5,Super fast delivery. Packaging could be better.,Positive,Yes,2025-03-19
+205,Nikhil,Galaxy Watch,4,Very comfortable to use. Price is slightly high.,Positive,No,2025-02-01
+206,Rahul,LG TV,5,Highly recommended. Packaging could be better.,Positive,No,2025-01-28
+207,Rohit,OnePlus Smartphone,5,Very satisfied. Software updates are slow.,Positive,Yes,2025-06-28
+208,Sanjana,Adidas Shoes,4,Very satisfied. Packaging could be better.,Positive,Yes,2025-01-11
+209,Sneha,Samsung Smartphone,5,Amazing quality. Battery drains a bit faster.,Positive,No,2025-04-21
+210,Ishita,Asus Laptop,5,Super fast delivery. Heating during heavy usage.,Positive,Yes,2025-08-05
+211,Aditya,HP Laptop,5,Premium build quality. Software updates are slow.,Positive,Yes,2025-09-17
+212,Neha,Nike Shoes,4,Super fast delivery. Battery drains a bit faster.,Positive,Yes,2025-04-20
+213,Aditya,Lenovo Laptop,5,Premium build quality. Customer support could improve.,Positive,Yes,2025-12-26
+214,Pooja,Apple Smartphone,4,Premium build quality. Software updates are slow.,Positive,No,2025-08-02
+215,Aditya,Canon Camera,3,Battery backup is excellent. Software updates are slow.,Neutral,No,2025-08-09
+216,Rahul,Dell Laptop,3,Battery backup is excellent. Customer support could improve.,Neutral,Yes,2025-04-11
+217,Meera,OnePlus Smartphone,4,Worth the money. Battery drains a bit faster.,Positive,Yes,2025-12-09
+218,Sneha,LG TV,5,Super fast delivery. Delivery was delayed.,Positive,No,2025-08-17
+219,Meera,Dell Laptop,4,Performance exceeded expectations. Heating during heavy usage.,Positive,Yes,2025-09-01
+220,Ishita,Boat Headphones,4,Amazing quality. Battery drains a bit faster.,Positive,Yes,2025-09-13
+221,Kabir,Nike Shoes,4,Highly recommended. Battery drains a bit faster.,Positive,No,2025-12-26
+222,Rahul,Acer Laptop,5,Amazing quality. Packaging could be better.,Positive,Yes,2025-08-28
+223,Nikhil,Puma Shoes,5,Very comfortable to use. Software updates are slow.,Positive,Yes,2025-06-06
+224,Rahul,Dell Laptop,4,Super fast delivery. Battery drains a bit faster.,Positive,Yes,2025-08-13
+225,Varun,Sony Headphones,5,Super fast delivery. Delivery was delayed.,Positive,No,2025-09-08
+226,Pooja,Nikon Camera,4,Super fast delivery. Delivery was delayed.,Positive,No,2025-01-22
+227,Arjun,Nike Shoes,4,Amazing quality. Packaging could be better.,Positive,Yes,2025-12-28
+228,Rahul,Dell Laptop,5,Performance exceeded expectations. Packaging could be better.,Positive,No,2025-08-08
+229,Anjali,Samsung Smartphone,5,Battery backup is excellent. Delivery was delayed.,Positive,No,2025-02-11
+230,Aisha,Galaxy Watch,4,Battery backup is excellent. Expected better accessories.,Positive,No,2025-03-20
+231,Priya,OnePlus Smartphone,5,Excellent product. Price is slightly high.,Positive,No,2025-03-21
+232,Karan,Galaxy Watch,5,Worth the money. Packaging could be better.,Positive,No,2025-06-18
+233,Karan,Canon Camera,5,Battery backup is excellent. Expected better accessories.,Positive,No,2025-06-19
+234,Meera,Samsung TV,5,Highly recommended. Customer support could improve.,Positive,Yes,2025-08-06
+235,Meera,Apple Watch,5,Amazing quality. Heating during heavy usage.,Positive,No,2025-02-17
+236,Ishita,OnePlus Smartphone,4,Performance exceeded expectations. Battery drains a bit faster.,Positive,No,2025-10-25
+237,Arjun,Canon Camera,5,Performance exceeded expectations. Packaging could be better.,Positive,Yes,2025-11-16
+238,Rohit,Asus Laptop,3,Amazing quality. Price is slightly high.,Neutral,Yes,2025-01-19
+239,Kabir,Asus Laptop,3,Premium build quality. Software updates are slow.,Neutral,No,2025-09-07
+240,Amit,JBL Speaker,4,Excellent product. Expected better accessories.,Positive,Yes,2025-06-24
+241,Vikram,Dell Laptop,5,Excellent product. Price is slightly high.,Positive,Yes,2025-02-25
+242,Vikram,Canon Camera,3,Premium build quality. Price is slightly high.,Neutral,No,2025-12-12
+243,Nikhil,Canon Camera,5,Performance exceeded expectations. Packaging could be better.,Positive,No,2025-07-09
+244,Sanjana,Puma Shoes,5,Highly recommended. Expected better accessories.,Positive,No,2025-06-16
+245,Amit,HP Laptop,4,Performance exceeded expectations. Expected better accessories.,Positive,No,2025-07-03
+246,Varun,LG TV,4,Very comfortable to use. Heating during heavy usage.,Positive,Yes,2025-01-01
+247,Riya,HP Laptop,4,Worth the money. Battery drains a bit faster.,Positive,No,2025-04-05
+248,Sneha,Canon Camera,5,Premium build quality. Battery drains a bit faster.,Positive,No,2025-04-02
+249,Vikram,JBL Speaker,5,Amazing quality. Software updates are slow.,Positive,No,2025-08-19
+250,Meera,Dell Laptop,4,Performance exceeded expectations. Heating during heavy usage.,Positive,No,2025-09-02
+251,Meera,Adidas Shoes,4,Performance exceeded expectations. Delivery was delayed.,Positive,No,2025-06-16
+252,Anjali,Adidas Shoes,4,Worth the money. Expected better accessories.,Positive,No,2025-09-08
+253,Amit,Dell Laptop,5,Battery backup is excellent. Customer support could improve.,Positive,No,2025-07-08
+254,Sanjana,HP Laptop,5,Highly recommended. Packaging could be better.,Positive,No,2025-03-13
+255,Vikram,LG TV,4,Highly recommended. Packaging could be better.,Positive,No,2025-12-15
+256,Pooja,JBL Speaker,5,Performance exceeded expectations. Customer support could improve.,Positive,No,2025-05-22
+257,Priya,Apple Watch,4,Highly recommended. Battery drains a bit faster.,Positive,Yes,2025-07-25
+258,Nikhil,JBL Speaker,4,Premium build quality. Packaging could be better.,Positive,Yes,2025-03-06
+259,Karan,Acer Laptop,4,Super fast delivery. Heating during heavy usage.,Positive,Yes,2025-04-25
+260,Arjun,HP Laptop,5,Battery backup is excellent. Delivery was delayed.,Positive,No,2025-08-02
+261,Nikhil,Samsung TV,5,Premium build quality. Delivery was delayed.,Positive,No,2025-04-03
+262,Arjun,Nikon Camera,3,Super fast delivery. Packaging could be better.,Neutral,Yes,2025-12-06
+263,Varun,Nike Shoes,5,Performance exceeded expectations. Delivery was delayed.,Positive,No,2025-10-06
+264,Neha,Adidas Shoes,5,Super fast delivery. Software updates are slow.,Positive,Yes,2025-09-21
+265,Riya,Apple Watch,4,Battery backup is excellent. Expected better accessories.,Positive,Yes,2025-03-16
+266,Varun,Nike Shoes,5,Highly recommended. Customer support could improve.,Positive,No,2025-12-19
+267,Priya,HP Laptop,5,Premium build quality. Packaging could be better.,Positive,No,2025-08-19
+268,Karan,OnePlus Smartphone,4,Super fast delivery. Software updates are slow.,Positive,Yes,2025-02-22
+269,Anjali,JBL Speaker,5,Premium build quality. Software updates are slow.,Positive,No,2025-01-22
+270,Karan,JBL Speaker,5,Very comfortable to use. Delivery was delayed.,Positive,No,2025-01-22
+271,Rohit,HP Laptop,5,Battery backup is excellent. Price is slightly high.,Positive,No,2025-10-18
+272,Anjali,Apple Smartphone,5,Very satisfied. Customer support could improve.,Positive,No,2025-02-17
+273,Varun,Apple Watch,4,Very comfortable to use. Delivery was delayed.,Positive,No,2025-03-11
+274,Karan,Boat Headphones,4,Super fast delivery. Packaging could be better.,Positive,No,2025-09-21
+275,Meera,Acer Laptop,3,Super fast delivery. Battery drains a bit faster.,Neutral,Yes,2025-03-26
+276,Aisha,Samsung Smartphone,4,Battery backup is excellent. Delivery was delayed.,Positive,Yes,2025-07-22
+277,Neha,Lenovo Laptop,4,Battery backup is excellent. Packaging could be better.,Positive,Yes,2025-12-07
+278,Arjun,Apple Smartphone,5,Worth the money. Heating during heavy usage.,Positive,No,2025-08-11
+279,Kabir,Acer Laptop,5,Worth the money. Software updates are slow.,Positive,No,2025-11-08
+280,Sanjana,Apple Watch,5,Battery backup is excellent. Expected better accessories.,Positive,Yes,2025-08-27
+281,Ishita,HP Laptop,4,Premium build quality. Battery drains a bit faster.,Positive,Yes,2025-10-12
+282,Vikram,Nikon Camera,4,Very satisfied. Delivery was delayed.,Positive,No,2025-09-16
+283,Aditya,Acer Laptop,5,Battery backup is excellent. Packaging could be better.,Positive,Yes,2025-05-17
+284,Riya,Canon Camera,3,Battery backup is excellent. Expected better accessories.,Neutral,Yes,2025-12-08
+285,Nikhil,OnePlus Smartphone,5,Very satisfied. Software updates are slow.,Positive,Yes,2025-08-22
+286,Kabir,Boat Headphones,4,Premium build quality. Battery drains a bit faster.,Positive,Yes,2025-07-13
+287,Rahul,Boat Headphones,5,Premium build quality. Software updates are slow.,Positive,Yes,2025-04-15
+288,Amit,Lenovo Laptop,5,Performance exceeded expectations. Customer support could improve.,Positive,Yes,2025-05-09
+289,Aisha,Apple Smartphone,4,Excellent product. Software updates are slow.,Positive,No,2025-05-23
+290,Neha,Dell Laptop,4,Amazing quality. Customer support could improve.,Positive,Yes,2025-12-13
+291,Sneha,Nikon Camera,5,Premium build quality. Price is slightly high.,Positive,Yes,2025-07-23
+292,Kabir,Samsung TV,4,Very comfortable to use. Expected better accessories.,Positive,No,2025-12-22
+293,Sneha,Nikon Camera,5,Very comfortable to use. Battery drains a bit faster.,Positive,No,2025-08-19
+294,Aisha,Lenovo Laptop,5,Very satisfied. Heating during heavy usage.,Positive,No,2025-10-26
+295,Sanjana,Lenovo Laptop,4,Worth the money. Customer support could improve.,Positive,No,2025-04-24
+296,Arjun,Samsung Smartphone,4,Performance exceeded expectations. Price is slightly high.,Positive,No,2025-11-05
+297,Rahul,Samsung TV,4,Highly recommended. Software updates are slow.,Positive,No,2025-11-10
+298,Riya,OnePlus Smartphone,4,Premium build quality. Price is slightly high.,Positive,No,2025-11-20
+299,Pooja,Lenovo Laptop,4,Amazing quality. Customer support could improve.,Positive,Yes,2025-08-11
+300,Neha,Apple Watch,5,Very comfortable to use. Packaging could be better.,Positive,Yes,2025-09-14
+301,Vikram,Apple Watch,5,Super fast delivery. Customer support could improve.,Positive,Yes,2025-10-10
+302,Sanjana,Dell Laptop,3,Excellent product. Heating during heavy usage.,Neutral,No,2025-12-26
+303,Karan,HP Laptop,4,Performance exceeded expectations. Software updates are slow.,Positive,No,2025-04-01
+304,Meera,Puma Shoes,4,Highly recommended. Software updates are slow.,Positive,No,2025-08-27
+305,Neha,HP Laptop,3,Highly recommended. Packaging could be better.,Neutral,Yes,2025-01-11
+306,Vikram,Samsung TV,4,Very comfortable to use. Delivery was delayed.,Positive,Yes,2025-09-24
+307,Nikhil,Nikon Camera,5,Highly recommended. Customer support could improve.,Positive,Yes,2025-01-03
+308,Rahul,Galaxy Watch,4,Excellent product. Heating during heavy usage.,Positive,Yes,2025-09-03
+309,Anjali,Galaxy Watch,4,Performance exceeded expectations. Packaging could be better.,Positive,No,2025-12-14
+310,Priya,Asus Laptop,5,Performance exceeded expectations. Heating during heavy usage.,Positive,No,2025-09-19
+311,Meera,Acer Laptop,5,Excellent product. Price is slightly high.,Positive,No,2025-03-18
+312,Pooja,Galaxy Watch,5,Highly recommended. Price is slightly high.,Positive,No,2025-01-24
+313,Priya,Apple Watch,4,Battery backup is excellent. Software updates are slow.,Positive,Yes,2025-04-23
+314,Priya,Nikon Camera,4,Premium build quality. Battery drains a bit faster.,Positive,Yes,2025-07-26
+315,Varun,LG TV,3,Battery backup is excellent. Software updates are slow.,Neutral,Yes,2025-12-27
+316,Rohit,Nikon Camera,5,Very comfortable to use. Price is slightly high.,Positive,Yes,2025-06-14
+317,Rohit,Dell Laptop,4,Amazing quality. Heating during heavy usage.,Positive,Yes,2025-12-15
+318,Varun,Sony Headphones,4,Worth the money. Packaging could be better.,Positive,No,2025-03-11
+319,Kabir,HP Laptop,4,Highly recommended. Customer support could improve.,Positive,Yes,2025-09-10
+320,Sanjana,Apple Watch,3,Premium build quality. Heating during heavy usage.,Neutral,Yes,2025-11-23
+321,Aditya,Samsung TV,5,Performance exceeded expectations. Customer support could improve.,Positive,Yes,2025-12-16
+322,Karan,Adidas Shoes,4,Performance exceeded expectations. Price is slightly high.,Positive,Yes,2025-11-26
+323,Meera,HP Laptop,3,Very comfortable to use. Packaging could be better.,Neutral,No,2025-12-14
+324,Pooja,Puma Shoes,4,Very satisfied. Packaging could be better.,Positive,Yes,2025-08-07
+325,Pooja,Asus Laptop,4,Amazing quality. Heating during heavy usage.,Positive,No,2025-01-19
+326,Priya,Canon Camera,5,Performance exceeded expectations. Battery drains a bit faster.,Positive,Yes,2025-05-08
+327,Neha,LG TV,5,Amazing quality. Delivery was delayed.,Positive,No,2025-11-19
+328,Aisha,OnePlus Smartphone,5,Performance exceeded expectations. Packaging could be better.,Positive,Yes,2025-12-18
+329,Aisha,Dell Laptop,4,Excellent product. Packaging could be better.,Positive,No,2025-07-02
+330,Sanjana,Galaxy Watch,5,Very comfortable to use. Expected better accessories.,Positive,Yes,2025-05-01
+331,Aditya,Apple Watch,3,Performance exceeded expectations. Expected better accessories.,Neutral,Yes,2025-11-13
+332,Sneha,Samsung Smartphone,3,Amazing quality. Price is slightly high.,Neutral,Yes,2025-03-14
+333,Kabir,Sony Headphones,4,Premium build quality. Battery drains a bit faster.,Positive,No,2025-06-02
+334,Amit,Galaxy Watch,5,Worth the money. Expected better accessories.,Positive,No,2025-04-25
+335,Arjun,Nikon Camera,3,Highly recommended. Customer support could improve.,Neutral,Yes,2025-11-18
+336,Karan,Adidas Shoes,4,Very satisfied. Expected better accessories.,Positive,No,2025-07-10
+337,Rahul,Apple Watch,5,Worth the money. Expected better accessories.,Positive,Yes,2025-10-05
+338,Priya,Adidas Shoes,4,Amazing quality. Software updates are slow.,Positive,No,2025-02-18
+339,Ishita,Canon Camera,4,Very satisfied. Software updates are slow.,Positive,No,2025-05-18
+340,Ishita,LG TV,5,Performance exceeded expectations. Customer support could improve.,Positive,No,2025-02-05
+341,Nikhil,Adidas Shoes,4,Worth the money. Price is slightly high.,Positive,Yes,2025-10-03
+342,Arjun,Adidas Shoes,4,Battery backup is excellent. Delivery was delayed.,Positive,No,2025-03-13
+343,Varun,Dell Laptop,5,Excellent product. Heating during heavy usage.,Positive,No,2025-01-20
+344,Amit,Canon Camera,5,Worth the money. Packaging could be better.,Positive,No,2025-10-19
+345,Pooja,Nike Shoes,4,Worth the money. Expected better accessories.,Positive,Yes,2025-01-20
+346,Anjali,Acer Laptop,5,Performance exceeded expectations. Battery drains a bit faster.,Positive,Yes,2025-02-14
+347,Vikram,Acer Laptop,4,Very satisfied. Heating during heavy usage.,Positive,Yes,2025-04-02
+348,Sanjana,Canon Camera,5,Performance exceeded expectations. Packaging could be better.,Positive,Yes,2025-05-20
+349,Sneha,Apple Smartphone,3,Performance exceeded expectations. Heating during heavy usage.,Neutral,Yes,2025-06-27
+350,Sanjana,Adidas Shoes,5,Excellent product. Heating during heavy usage.,Positive,No,2025-11-20
+351,Priya,Puma Shoes,5,Worth the money. Price is slightly high.,Positive,Yes,2025-06-06
+352,Karan,Dell Laptop,4,Highly recommended. Expected better accessories.,Positive,Yes,2025-01-23
+353,Aditya,JBL Speaker,4,Very satisfied. Software updates are slow.,Positive,No,2025-04-11
+354,Karan,LG TV,5,Super fast delivery. Customer support could improve.,Positive,No,2025-08-04
+355,Pooja,Adidas Shoes,5,Super fast delivery. Expected better accessories.,Positive,Yes,2025-11-06
+356,Riya,Canon Camera,5,Amazing quality. Software updates are slow.,Positive,No,2025-10-03
+357,Meera,Asus Laptop,5,Amazing quality. Heating during heavy usage.,Positive,Yes,2025-11-03
+358,Meera,Sony Headphones,5,Very satisfied. Battery drains a bit faster.,Positive,Yes,2025-12-21
+359,Vikram,Samsung Smartphone,4,Super fast delivery. Customer support could improve.,Positive,Yes,2025-09-25
+360,Meera,LG TV,5,Amazing quality. Heating during heavy usage.,Positive,Yes,2025-11-13
+361,Aisha,LG TV,4,Highly recommended. Packaging could be better.,Positive,Yes,2025-08-09
+362,Kabir,Puma Shoes,4,Battery backup is excellent. Customer support could improve.,Positive,No,2025-04-15
+363,Karan,Samsung Smartphone,5,Excellent product. Heating during heavy usage.,Positive,No,2025-08-01
+364,Amit,Nike Shoes,4,Highly recommended. Software updates are slow.,Positive,No,2025-10-14
+365,Rohit,Puma Shoes,5,Very satisfied. Battery drains a bit faster.,Positive,No,2025-02-16
+366,Sneha,Asus Laptop,4,Performance exceeded expectations. Price is slightly high.,Positive,No,2025-06-04
+367,Priya,Dell Laptop,5,Battery backup is excellent. Software updates are slow.,Positive,Yes,2025-06-20
+368,Aisha,Apple Smartphone,5,Battery backup is excellent. Packaging could be better.,Positive,Yes,2025-02-04
+369,Sneha,Samsung Smartphone,4,Excellent product. Heating during heavy usage.,Positive,Yes,2025-07-03
+370,Rohit,Samsung TV,4,Worth the money. Software updates are slow.,Positive,Yes,2025-07-23
+371,Sneha,Asus Laptop,4,Highly recommended. Heating during heavy usage.,Positive,Yes,2025-04-20
+372,Rohit,LG TV,5,Very comfortable to use. Packaging could be better.,Positive,No,2025-07-08
+373,Riya,Puma Shoes,4,Super fast delivery. Expected better accessories.,Positive,Yes,2025-05-20
+374,Riya,Acer Laptop,5,Excellent product. Heating during heavy usage.,Positive,Yes,2025-02-25
+375,Nikhil,Asus Laptop,4,Battery backup is excellent. Packaging could be better.,Positive,No,2025-03-05
+376,Aisha,OnePlus Smartphone,5,Premium build quality. Battery drains a bit faster.,Positive,Yes,2025-06-09
+377,Meera,Samsung Smartphone,5,Excellent product. Software updates are slow.,Positive,Yes,2025-12-17
+378,Pooja,Apple Watch,4,Worth the money. Customer support could improve.,Positive,Yes,2025-10-06
+379,Rahul,Boat Headphones,5,Battery backup is excellent. Battery drains a bit faster.,Positive,No,2025-12-01
+380,Riya,Boat Headphones,5,Highly recommended. Packaging could be better.,Positive,Yes,2025-07-23
+381,Arjun,Dell Laptop,4,Excellent product. Expected better accessories.,Positive,No,2025-01-17
+382,Meera,LG TV,5,Excellent product. Expected better accessories.,Positive,Yes,2025-09-28
+383,Karan,OnePlus Smartphone,3,Very comfortable to use. Delivery was delayed.,Neutral,Yes,2025-07-10
+384,Neha,Samsung TV,4,Excellent product. Expected better accessories.,Positive,No,2025-08-08
+385,Anjali,Galaxy Watch,5,Worth the money. Heating during heavy usage.,Positive,Yes,2025-03-20
+386,Sneha,LG TV,5,Excellent product. Battery drains a bit faster.,Positive,No,2025-01-18
+387,Sneha,Sony Headphones,5,Super fast delivery. Software updates are slow.,Positive,No,2025-10-02
+388,Amit,LG TV,4,Amazing quality. Heating during heavy usage.,Positive,Yes,2025-12-07
+389,Varun,Adidas Shoes,4,Excellent product. Battery drains a bit faster.,Positive,Yes,2025-03-18
+390,Sneha,Sony Headphones,4,Excellent product. Customer support could improve.,Positive,Yes,2025-02-14
+391,Nikhil,LG TV,5,Very satisfied. Software updates are slow.,Positive,No,2025-02-16
+392,Ishita,Sony Headphones,5,Amazing quality. Battery drains a bit faster.,Positive,Yes,2025-02-19
+393,Arjun,Sony Headphones,4,Excellent product. Price is slightly high.,Positive,Yes,2025-08-17
+394,Riya,Lenovo Laptop,5,Very satisfied. Customer support could improve.,Positive,Yes,2025-12-09
+395,Ishita,OnePlus Smartphone,4,Highly recommended. Software updates are slow.,Positive,No,2025-10-04
+396,Aisha,LG TV,4,Amazing quality. Expected better accessories.,Positive,Yes,2025-04-09
+397,Aditya,Puma Shoes,4,Performance exceeded expectations. Expected better accessories.,Positive,Yes,2025-06-27
+398,Aditya,Samsung Smartphone,5,Very comfortable to use. Software updates are slow.,Positive,Yes,2025-09-03
+399,Nikhil,Lenovo Laptop,5,Performance exceeded expectations. Software updates are slow.,Positive,Yes,2025-11-16
+400,Varun,Puma Shoes,4,Excellent product. Heating during heavy usage.,Positive,Yes,2025-05-06
+401,Karan,Samsung TV,5,Worth the money. Packaging could be better.,Positive,No,2025-07-19
+402,Nikhil,HP Laptop,4,Battery backup is excellent. Expected better accessories.,Positive,No,2025-06-06
+403,Aisha,OnePlus Smartphone,4,Amazing quality. Customer support could improve.,Positive,No,2025-05-10
+404,Sneha,LG TV,3,Very satisfied. Delivery was delayed.,Neutral,No,2025-05-22
+405,Riya,Nike Shoes,3,Very satisfied. Delivery was delayed.,Neutral,No,2025-05-06
+406,Karan,Apple Smartphone,5,Premium build quality. Delivery was delayed.,Positive,Yes,2025-11-15
+407,Sanjana,Puma Shoes,5,Worth the money. Battery drains a bit faster.,Positive,Yes,2025-08-05
+408,Arjun,Adidas Shoes,3,Excellent product. Price is slightly high.,Neutral,Yes,2025-08-21
+409,Aisha,Dell Laptop,5,Very comfortable to use. Customer support could improve.,Positive,Yes,2025-01-13
+410,Ishita,Samsung Smartphone,5,Very comfortable to use. Customer support could improve.,Positive,Yes,2025-11-08
+411,Meera,LG TV,3,Battery backup is excellent. Heating during heavy usage.,Neutral,Yes,2025-06-21
+412,Nikhil,Galaxy Watch,3,Premium build quality. Heating during heavy usage.,Neutral,Yes,2025-01-27
+413,Nikhil,Canon Camera,4,Performance exceeded expectations. Delivery was delayed.,Positive,Yes,2025-03-07
+414,Ishita,Nikon Camera,4,Performance exceeded expectations. Software updates are slow.,Positive,Yes,2025-12-14
+415,Riya,LG TV,4,Battery backup is excellent. Battery drains a bit faster.,Positive,Yes,2025-04-26
+416,Kabir,Galaxy Watch,4,Very satisfied. Packaging could be better.,Positive,Yes,2025-10-05
+417,Aisha,Adidas Shoes,5,Very satisfied. Battery drains a bit faster.,Positive,Yes,2025-02-27
+418,Riya,Adidas Shoes,5,Very comfortable to use. Price is slightly high.,Positive,Yes,2025-04-28
+419,Rahul,Sony Headphones,5,Very comfortable to use. Price is slightly high.,Positive,Yes,2025-12-01
+420,Anjali,Lenovo Laptop,5,Excellent product. Expected better accessories.,Positive,Yes,2025-09-18
+421,Varun,Samsung TV,4,Battery backup is excellent. Price is slightly high.,Positive,No,2025-06-03
+422,Aisha,Samsung TV,3,Super fast delivery. Software updates are slow.,Neutral,No,2025-02-05
+423,Arjun,JBL Speaker,4,Amazing quality. Price is slightly high.,Positive,Yes,2025-09-17
+424,Nikhil,Apple Watch,4,Very comfortable to use. Packaging could be better.,Positive,No,2025-01-07
+425,Riya,Dell Laptop,4,Excellent product. Expected better accessories.,Positive,Yes,2025-08-24
+426,Anjali,Apple Smartphone,4,Very comfortable to use. Delivery was delayed.,Positive,No,2025-09-15
+427,Sanjana,Nikon Camera,4,Premium build quality. Battery drains a bit faster.,Positive,No,2025-11-03
+428,Amit,Nikon Camera,4,Worth the money. Delivery was delayed.,Positive,Yes,2025-01-08
+429,Riya,Asus Laptop,5,Performance exceeded expectations. Delivery was delayed.,Positive,Yes,2025-11-15
+430,Pooja,Puma Shoes,4,Very satisfied. Heating during heavy usage.,Positive,No,2025-06-01
+431,Kabir,Acer Laptop,3,Super fast delivery. Customer support could improve.,Neutral,Yes,2025-04-15
+432,Amit,LG TV,4,Highly recommended. Battery drains a bit faster.,Positive,No,2025-06-08
+433,Priya,Samsung TV,4,Worth the money. Expected better accessories.,Positive,Yes,2025-11-12
+434,Sneha,Dell Laptop,5,Highly recommended. Expected better accessories.,Positive,No,2025-10-15
+435,Vikram,Puma Shoes,4,Performance exceeded expectations. Packaging could be better.,Positive,No,2025-07-25
+436,Sneha,Galaxy Watch,4,Premium build quality. Heating during heavy usage.,Positive,Yes,2025-04-17
+437,Meera,Apple Watch,4,Worth the money. Customer support could improve.,Positive,Yes,2025-03-15
+438,Sanjana,Puma Shoes,5,Worth the money. Heating during heavy usage.,Positive,Yes,2025-07-19
+439,Neha,Sony Headphones,5,Very comfortable to use. Price is slightly high.,Positive,Yes,2025-04-22
+440,Arjun,Samsung Smartphone,5,Amazing quality. Customer support could improve.,Positive,No,2025-08-17
+441,Karan,Canon Camera,4,Worth the money. Delivery was delayed.,Positive,Yes,2025-03-04
+442,Meera,Nike Shoes,4,Super fast delivery. Delivery was delayed.,Positive,No,2025-01-26
+443,Varun,Samsung Smartphone,5,Battery backup is excellent. Heating during heavy usage.,Positive,No,2025-05-27
+444,Aisha,Samsung Smartphone,5,Super fast delivery. Packaging could be better.,Positive,Yes,2025-11-27
+445,Kabir,Acer Laptop,4,Very comfortable to use. Customer support could improve.,Positive,No,2025-01-06
+446,Meera,Adidas Shoes,4,Very comfortable to use. Battery drains a bit faster.,Positive,No,2025-04-09
+447,Meera,Nikon Camera,3,Very satisfied. Delivery was delayed.,Neutral,No,2025-08-16
+448,Rohit,Dell Laptop,5,Premium build quality. Heating during heavy usage.,Positive,Yes,2025-07-02
+449,Amit,OnePlus Smartphone,5,Battery backup is excellent. Price is slightly high.,Positive,No,2025-06-01
+450,Aisha,Galaxy Watch,5,Battery backup is excellent. Price is slightly high.,Positive,No,2025-03-11
+451,Vikram,Asus Laptop,4,Excellent product. Packaging could be better.,Positive,Yes,2025-10-09
+452,Aisha,Sony Headphones,3,Highly recommended. Price is slightly high.,Neutral,Yes,2025-08-13
+453,Vikram,Nike Shoes,5,Premium build quality. Delivery was delayed.,Positive,No,2025-09-02
+454,Neha,HP Laptop,4,Very satisfied. Customer support could improve.,Positive,No,2025-11-05
+455,Riya,Sony Headphones,4,Very satisfied. Customer support could improve.,Positive,Yes,2025-08-14
+456,Arjun,Acer Laptop,5,Very satisfied. Software updates are slow.,Positive,Yes,2025-07-22
+457,Rahul,Puma Shoes,4,Very satisfied. Heating during heavy usage.,Positive,Yes,2025-08-08
+458,Sanjana,JBL Speaker,5,Premium build quality. Software updates are slow.,Positive,No,2025-04-26
+459,Sneha,Samsung Smartphone,4,Performance exceeded expectations. Customer support could improve.,Positive,No,2025-08-21
+460,Rahul,Nikon Camera,4,Super fast delivery. Expected better accessories.,Positive,Yes,2025-03-19
+461,Meera,OnePlus Smartphone,4,Highly recommended. Customer support could improve.,Positive,No,2025-12-13
+462,Vikram,HP Laptop,5,Super fast delivery. Battery drains a bit faster.,Positive,Yes,2025-10-15
+463,Neha,OnePlus Smartphone,4,Super fast delivery. Packaging could be better.,Positive,Yes,2025-05-13
+464,Aditya,Apple Watch,5,Premium build quality. Price is slightly high.,Positive,Yes,2025-12-09
+465,Karan,LG TV,5,Highly recommended. Battery drains a bit faster.,Positive,No,2025-12-03
+466,Sneha,Apple Smartphone,3,Battery backup is excellent. Packaging could be better.,Neutral,Yes,2025-06-16
+467,Meera,Canon Camera,4,Very satisfied. Delivery was delayed.,Positive,Yes,2025-03-05
+468,Ishita,Boat Headphones,4,Premium build quality. Packaging could be better.,Positive,No,2025-12-16
+469,Priya,OnePlus Smartphone,4,Premium build quality. Battery drains a bit faster.,Positive,Yes,2025-11-06
+470,Neha,Acer Laptop,4,Super fast delivery. Delivery was delayed.,Positive,Yes,2025-09-11
+471,Nikhil,Asus Laptop,3,Premium build quality. Software updates are slow.,Neutral,Yes,2025-01-01
+472,Kabir,Asus Laptop,5,Performance exceeded expectations. Customer support could improve.,Positive,No,2025-07-04
+473,Meera,Nikon Camera,4,Highly recommended. Delivery was delayed.,Positive,Yes,2025-06-25
+474,Ishita,Samsung TV,5,Battery backup is excellent. Battery drains a bit faster.,Positive,Yes,2025-02-28
+475,Meera,JBL Speaker,5,Excellent product. Delivery was delayed.,Positive,Yes,2025-10-24
+476,Varun,Samsung Smartphone,5,Excellent product. Software updates are slow.,Positive,No,2025-02-06
+477,Ishita,JBL Speaker,5,Highly recommended. Delivery was delayed.,Positive,Yes,2025-10-22
+478,Sanjana,Acer Laptop,3,Battery backup is excellent. Price is slightly high.,Neutral,Yes,2025-11-07
+479,Sanjana,Nike Shoes,3,Worth the money. Expected better accessories.,Neutral,No,2025-04-02
+480,Neha,Samsung Smartphone,5,Very satisfied. Heating during heavy usage.,Positive,No,2025-02-09
+481,Priya,Canon Camera,5,Very comfortable to use. Expected better accessories.,Positive,Yes,2025-08-01
+482,Riya,Lenovo Laptop,5,Performance exceeded expectations. Price is slightly high.,Positive,Yes,2025-08-20
+483,Nikhil,Galaxy Watch,4,Premium build quality. Software updates are slow.,Positive,No,2025-01-06
+484,Ishita,Lenovo Laptop,4,Premium build quality. Software updates are slow.,Positive,Yes,2025-06-06
+485,Arjun,Acer Laptop,4,Very comfortable to use. Delivery was delayed.,Positive,Yes,2025-03-07
+486,Pooja,Asus Laptop,4,Highly recommended. Price is slightly high.,Positive,Yes,2025-06-22
+487,Varun,Boat Headphones,5,Very comfortable to use. Price is slightly high.,Positive,Yes,2025-07-24
+488,Meera,Apple Smartphone,5,Very comfortable to use. Heating during heavy usage.,Positive,Yes,2025-12-06
+489,Sanjana,Galaxy Watch,5,Very satisfied. Delivery was delayed.,Positive,Yes,2025-05-12
+490,Meera,Boat Headphones,4,Amazing quality. Delivery was delayed.,Positive,Yes,2025-06-27
+491,Riya,Samsung Smartphone,5,Performance exceeded expectations. Expected better accessories.,Positive,No,2025-09-12
+492,Pooja,LG TV,4,Amazing quality. Expected better accessories.,Positive,Yes,2025-11-13
+493,Arjun,Lenovo Laptop,4,Worth the money. Price is slightly high.,Positive,Yes,2025-04-08
+494,Priya,Sony Headphones,4,Super fast delivery. Heating during heavy usage.,Positive,Yes,2025-11-28
+495,Varun,OnePlus Smartphone,4,Very satisfied. Packaging could be better.,Positive,No,2025-11-03
+496,Sanjana,OnePlus Smartphone,5,Excellent product. Software updates are slow.,Positive,Yes,2025-09-14
+497,Aisha,LG TV,5,Premium build quality. Heating during heavy usage.,Positive,No,2025-04-27
+498,Pooja,Nikon Camera,4,Super fast delivery. Battery drains a bit faster.,Positive,No,2025-08-25
+499,Rohit,Apple Smartphone,4,Worth the money. Price is slightly high.,Positive,Yes,2025-03-23
+500,Priya,OnePlus Smartphone,5,Worth the money. Software updates are slow.,Positive,No,2025-05-21

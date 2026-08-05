@@ -1,14 +1,7 @@
 # ==================== Imports ====================
  
 import streamlit as st
- 
-from components.hero import render_hero
-from components.search import render_search
-from components.metrics import render_metrics
-from components.feature_cards import render_feature_cards
-from components.footer import render_footer
- 
- 
+
 # ==================== Page Configuration ====================
  
 st.set_page_config(
@@ -17,39 +10,31 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="collapsed",
 )
+
+from components.hero import render_hero
+from components.search import render_search
+from components.metrics import render_metrics
+from components.feature_cards import render_feature_cards
+from components.footer import render_footer
+ 
+home = st.Page("pages/Home.py", title="Home")
+recommend = st.Page("pages/Product_Recommendation.py", title="Product Recommendation")
+compare = st.Page("pages/Product_Comparison.py", title="Product Comparison")
+insights = st.Page("pages/Customer_Insights.py", title="Customer Insights")
+ask = st.Page("pages/Ask_AI.py", title="Ask AI")
+about = st.Page("pages/About.py", title="About")
+team = st.Page("pages/Team.py", title="Team")
+ 
+pg = st.navigation([
+    home,
+    recommend,
+    compare,
+    insights,
+    ask,
+    about,
+    team,
+])
+ 
+pg.run()
  
  
-# ==================== Custom CSS ====================
- 
-st.markdown(
-    """
-    <style>
-        .block-container{
-            padding-top:2rem;
-            padding-bottom:2rem;
-        }
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
- 
- 
-# ==================== Main Application ====================
- 
-def main():
- 
-    render_hero()
- 
-    render_search()
- 
-    render_metrics()
- 
-    render_feature_cards()
- 
-    render_footer()
- 
- 
-# ==================== Run Application ====================
- 
-if __name__ == "__main__":
-    main()

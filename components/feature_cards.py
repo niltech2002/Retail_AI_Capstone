@@ -25,10 +25,8 @@ def render_feature_cards():
                 "Get personalized product recommendations based on your preferences and search history."
             )
  
-            st.button(
-                "Explore",
-                key="recommendation"
-            )
+            if st.button("Explore", key="explore_btn"):
+                st.switch_page("pages/Product_Recommendation.py")
  
     with col2:
  
@@ -40,10 +38,10 @@ def render_feature_cards():
                 "Compare multiple products side by side based on price, ratings, and features."
             )
  
-            st.button(
-                "Compare",
-                key="comparison"
-            )
+            if st.button("Compare", key="compare_btn"):
+                st.switch_page("pages/Product_Comparison.py")
+ 
+ 
  
     with col3:
  
@@ -55,10 +53,8 @@ def render_feature_cards():
                 "Ask questions about products and receive intelligent answers instantly."
             )
  
-            st.button(
-                "Chat Now",
-                key="assistant"
-            )
+            if st.button("Chat Now", key="chat_btn"):
+                st.switch_page("pages/Ask_AI.py")
  
     st.divider()
  

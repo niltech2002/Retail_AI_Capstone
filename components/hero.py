@@ -26,16 +26,12 @@ def render_hero():
         col1, col2 = st.columns(2)
  
         with col1:
-            st.button(
-                "🚀 Start Exploring",
-                use_container_width=True,
-            )
+            if st.button("Start Exploring", use_container_width=True):
+                st.switch_page("pages/Product_Recommendation.py")
  
         with col2:
-            st.button(
-                "📊 View Dashboard",
-                use_container_width=True,
-            )
+            if st.button("View Dashboard", use_container_width=True):
+                st.switch_page("pages/Customer_Insights.py")
  
         st.success(
             "✨ AI Recommendations • Product Comparison • Customer Insights"
