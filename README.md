@@ -104,6 +104,48 @@ python -m streamlit run app.py
 
 API contract reference: [backend/API_CONTRACT.md](backend/API_CONTRACT.md)
 
+## Azure Deployment
+
+This repo includes deployment scripts for Azure Container Apps:
+
+- PowerShell script: [deploy/azure-container-apps.ps1](deploy/azure-container-apps.ps1)
+- Bash script: [deploy/azure-container-apps.sh](deploy/azure-container-apps.sh)
+
+### Prerequisites
+
+- Azure subscription with permission to create Resource Group, ACR, and Container Apps.
+- Azure CLI available (or use Azure Cloud Shell, recommended).
+- Azure OpenAI credentials if MOCK_AI_ENABLED is false.
+
+### Recommended (Cloud Shell)
+
+1. Open Azure Cloud Shell in Bash mode.
+2. Clone this repository.
+3. Export your Azure OpenAI key in Cloud Shell terminal:
+    export AZURE_OPENAI_API_KEY="your-key"
+4. Run deployment script:
+
+    bash deploy/azure-container-apps.sh <resource-group> <location> <acr-name> <container-apps-env> <backend-app> <frontend-app> [subscription-id]
+
+Example:
+
+    bash deploy/azure-container-apps.sh retail-ai-rg eastus retailaiacr retail-ai-env retail-ai-backend retail-ai-frontend
+
+### Local PowerShell
+
+1. Ensure Azure CLI is installed and authenticated.
+2. Set key in environment:
+    $env:AZURE_OPENAI_API_KEY="your-key"
+3. Run:
+
+    .\deploy\azure-container-apps.ps1 -ResourceGroup retail-ai-rg -Location eastus -AcrName retailaiacr -ContainerAppsEnv retail-ai-env -BackendApp retail-ai-backend -FrontendApp retail-ai-frontend -AzureOpenAiEndpoint "https://<your-resource>.services.ai.azure.com"
+
+### Notes
+
+- Frontend is configured with RETAIL_AI_BACKEND_URL pointing to deployed backend URL.
+- Backend CORS is updated automatically to include frontend URL.
+- Current project uses local SQLite and local vector store paths; for production-grade persistence, switch to managed database and persistent storage.
+
 ## Data and Scope Policy
 
 - Assistant answers are constrained to retail and dataset-supported content.
