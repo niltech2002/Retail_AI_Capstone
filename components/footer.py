@@ -12,27 +12,27 @@ def render_footer():
     col1, col2, col3 = st.columns(3)
  
     with col1:
-        st.markdown("### 🛒 Retail AI Assistant")
+        st.markdown("### Retail AI Assistant")
         st.caption(
             "An AI-powered shopping platform that helps users discover, compare, and choose products intelligently."
         )
  
     with col2:
-        st.markdown("### 📌 Quick Links")
-        st.write("🏠 Home")
-        st.write("🔍 Search")
-        st.write("📊 Dashboard")
-        st.write("🤖 AI Assistant")
+        st.markdown("### Quick Links")
+        st.write("Home")
+        st.write("Search")
+        st.write("Dashboard")
+        st.write("AI Assistant")
  
     with col3:
-        st.markdown("### 👨‍💻 Developed By")
+        st.markdown("### Developed By")
         st.write("Retail AI Capstone Team")
-        st.caption("Powered by Streamlit • Python • AI")
+        st.caption("Powered by Streamlit | Python | AI")
  
     st.markdown(
         """
         <div style="text-align:center; color:gray; padding-top:20px;">
-            © 2026 Retail AI Assistant | All Rights Reserved
+            (c) 2026 Retail AI Assistant | All Rights Reserved
         </div>
         """,
         unsafe_allow_html=True,

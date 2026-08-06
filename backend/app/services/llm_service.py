@@ -12,20 +12,51 @@ class LLMService:
         self.api_key = settings.openai_api_key or os.getenv("OPENAI_API_KEY", "")
         self.model_name = settings.llm_model
         self.temperature = settings.llm_temperature
+        self.provider = (settings.llm_provider or "openai").lower().strip()
         self._llm = None
 
-        if self.api_key:
-            try:
+        try:
+            if self.provider == "azure":
+                self._llm = self._build_azure_chat_model()
+                if self._llm is not None:
+                    logger.info("Initialized Azure OpenAI chat deployment: %s", settings.azure_openai_chat_deployment)
+            elif self.api_key:
                 from langchain_openai import ChatOpenAI
+
                 self._llm = ChatOpenAI(
                     model=self.model_name,
                     temperature=self.temperature,
                     api_key=self.api_key,
                 )
-                logger.info(f"Initialized ChatOpenAI model: {self.model_name}")
-            except Exception as e:
-                logger.warning(f"Failed to initialize ChatOpenAI: {e}. Falling back to rule-based engine.")
-                self._llm = None
+                logger.info("Initialized OpenAI chat model: %s", self.model_name)
+            else:
+                logger.info("OPENAI_API_KEY not configured. Falling back to rule-based responses.")
+        except Exception as e:
+            logger.warning("Failed to initialize managed chat model: %s. Falling back to rule-based engine.", e)
+            self._llm = None
+
+    def _build_azure_chat_model(self) -> Any:
+        endpoint = settings.azure_openai_endpoint.strip()
+        api_key = settings.azure_openai_api_key.strip()
+        deployment = settings.azure_openai_chat_deployment.strip()
+        api_version = settings.azure_openai_api_version.strip()
+
+        if not endpoint or not api_key or not deployment:
+            logger.warning(
+                "Azure OpenAI chat is selected but endpoint/key/deployment is missing. "
+                "Set AZURE_OPENAI_ENDPOINT, AZURE_OPENAI_API_KEY, AZURE_OPENAI_CHAT_DEPLOYMENT."
+            )
+            return None
+
+        from langchain_openai import AzureChatOpenAI
+
+        # gpt-5.6-sol and similar o-series models only accept the default temperature (1)
+        return AzureChatOpenAI(
+            azure_endpoint=endpoint,
+            api_key=api_key,
+            api_version=api_version,
+            azure_deployment=deployment,
+        )
 
     def classify_intent(self, message: str) -> str:
         """Classify user prompt into intent category using LLM or rule engine."""
@@ -142,8 +173,11 @@ class LLMService:
         products = context.get("products", [])
         recommendations = context.get("recommendations", [])
         accessories = context.get("accessories", [])
+        retrieval_context = context.get("retrieval_context", [])
 
-        sources = [p.get("name", "Product") for p in (products + recommendations)[:3]]
+        sources = [item.get("source", item.get("product_name", "Catalog")) for item in retrieval_context[:3]]
+        if not sources:
+            sources = [p.get("name", "Product") for p in (products + recommendations)[:3]]
 
         follow_ups = [
             "Would you like to compare this item with alternatives?",
@@ -157,7 +191,10 @@ class LLMService:
                 sys_prompt = (
                     f"You are the Retail AI Shopping Assistant. Context Intent: {intent}. "
                     f"Products found: {[p.get('name') for p in products[:3]]}. "
-                    "Provide a polite, accurate, and helpful response."
+                    f"Retrieved context: {[item.get('content') for item in retrieval_context[:2]]}. "
+                    "Provide a polite, accurate, and helpful response. "
+                    "Important: If the user asks anything unrelated to retail shopping or this catalog, "
+                    "do not answer that topic. Instead, briefly state scope and ask a retail-focused follow-up."
                 )
                 res = self._llm.invoke([SystemMessage(content=sys_prompt), HumanMessage(content=message)])
                 return res.content.strip(), sources, follow_ups
@@ -167,13 +204,17 @@ class LLMService:
         if products:
             top = products[0]
             reply = (
-                f"Regarding **'{message}'**, I recommend starting with **{top.get('name')}** "
-                f"by {top.get('brand')} (₹{top.get('price'):,.0f}, {top.get('rating')}⭐)."
+                f"Based on **'{message}'**, I recommend **{top.get('name')}** "
+                f"by {top.get('brand')} — ₹{top.get('price'):,.0f} · {top.get('rating')}⭐ · {top.get('availability', 'Check availability')}. "
+                f"{top.get('description', '')}"
             )
             if accessories:
                 accs = ", ".join([a.get('name') for a in accessories[:2]])
-                reply += f"\n\n**Recommended Accessories (Tool Calling):** {accs}."
+                reply += f"\n\nYou may also consider these accessories: **{accs}**."
+            if len(products) > 1:
+                others = ", ".join([p.get('name') for p in products[1:3]])
+                reply += f"\n\nOther matches: {others}."
         else:
-            reply = f"I've analyzed your query regarding '{message}'. Let me know if you want me to filter products by category or price range!"
+            reply = f"I searched the catalog for **'{message}'** but found no exact matches. Try a broader term or different category."
 
         return reply, sources, follow_ups

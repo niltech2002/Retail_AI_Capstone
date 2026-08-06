@@ -1,0 +1,30 @@
+[
+  {
+    "id": "eval-chat-warranty-001",
+    "workflow": "chat",
+    "query": "What warranty support does the Apex Gaming Laptop include?",
+    "expected_keywords": ["warranty", "Apex", "one-year"],
+    "expected_source_contains": ["FAQ::Does the Apex Gaming Laptop include warranty support?"]
+  },
+  {
+    "id": "eval-recommend-gaming-001",
+    "workflow": "recommendation",
+    "query": "Recommend a gaming laptop under 80000",
+    "expected_product_ids": ["prd-gaming-laptop"]
+  },
+  {
+    "id": "eval-compare-001",
+    "workflow": "comparison",
+    "product_1_id": "prd-gaming-laptop",
+    "product_2_id": "prd-iphone-15",
+    "expected_response_fields": ["winner", "summary", "feature_rows"]
+  },
+  {
+    "id": "eval-insights-electronics-001",
+    "workflow": "insights",
+    "query_params": {
+      "category": "Electronics"
+    },
+    "expected_fields": ["summary", "overview", "sources"]
+  }
+]

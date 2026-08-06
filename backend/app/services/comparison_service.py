@@ -1,3 +1,5 @@
+import logging
+
 from sqlalchemy.orm import Session
 
 from app.core.config import settings
@@ -6,6 +8,9 @@ from app.schemas.comparison import ComparisonFeatureRow, ComparisonRequest, Comp
 from app.schemas.product import ProductRead
 from app.services.ai_service import AIService
 from app.services.langgraph_agent import LangGraphRetailAgent
+
+
+logger = logging.getLogger(__name__)
 
 
 class ComparisonService:
@@ -23,6 +28,13 @@ class ComparisonService:
 
         # Delegate comparison evaluation to LangGraph LLM service
         summary = self.ai_service.summarize_comparison(product_1, product_2, winner)
+
+        logger.info(
+            "comparison_completed product_1=%s product_2=%s winner=%s",
+            product_1.id,
+            product_2.id,
+            winner,
+        )
 
         return ComparisonResponse(
             product_1=ProductRead.model_validate(product_1),

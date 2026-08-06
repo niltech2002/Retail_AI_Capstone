@@ -9,5 +9,9 @@ router = APIRouter()
 
 
 @router.get("", response_model=InsightsResponse)
-def get_insights(db: Session = Depends(get_db)) -> InsightsResponse:
-    return InsightService(db).generate()
+def get_insights(
+    category: str | None = None,
+    product_id: str | None = None,
+    db: Session = Depends(get_db),
+) -> InsightsResponse:
+    return InsightService(db).generate(category=category, product_id=product_id)

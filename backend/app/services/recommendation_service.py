@@ -1,3 +1,5 @@
+import logging
+
 from sqlalchemy.orm import Session
 
 from app.core.config import settings
@@ -6,6 +8,10 @@ from app.schemas.recommendation import RecommendationItem, RecommendationRequest
 from app.services.ai_service import AIService
 from app.services.langgraph_agent import LangGraphRetailAgent
 from app.services.product_service import ProductService
+from app.services.rag_service import RAGService
+
+
+logger = logging.getLogger(__name__)
 
 
 class RecommendationService:
@@ -14,6 +20,7 @@ class RecommendationService:
         self.product_service = ProductService(db)
         self.ai_service = AIService(mock_enabled=settings.mock_ai_enabled)
         self.agent = LangGraphRetailAgent(db)
+        self.rag_service = RAGService(db)
 
     def recommend(self, payload: RecommendationRequest) -> RecommendationResponse:
         catalog = self.product_service.search_products(
@@ -24,6 +31,9 @@ class RecommendationService:
             max_price=payload.max_price,
             limit=50,
         ).products
+
+        if not catalog:
+            catalog = self._fallback_catalog_from_rag(payload)
 
         ranked = sorted(
             catalog,
@@ -52,6 +62,13 @@ class RecommendationService:
         accessories = self.agent._tool_recommend_accessories(products_for_summary)
         summary = self.ai_service.summarize_recommendation(payload.query, products_for_summary, accessories)
 
+        logger.info(
+            "recommendation_completed query=%s recommendation_ids=%s accessory_names=%s",
+            payload.query,
+            [item.product.id for item in recommendations],
+            [item.get("name") for item in accessories],
+        )
+
         return RecommendationResponse(
             query=payload.query,
             summary=summary,
@@ -64,6 +81,32 @@ class RecommendationService:
             },
             recommendations=recommendations,
         )
+
+    def _fallback_catalog_from_rag(self, payload: RecommendationRequest) -> list[Product]:
+        retrieved_docs = self.rag_service.retrieve(payload.query, limit=10)
+        fallback: list[Product] = []
+        seen_ids: set[str] = set()
+
+        for item in retrieved_docs:
+            if item.product_id in seen_ids:
+                continue
+            product = self.product_service.get_product_model(item.product_id)
+            if product is None:
+                continue
+
+            if payload.category and product.category.lower() != payload.category.lower():
+                continue
+            if payload.min_rating is not None and product.rating < payload.min_rating:
+                continue
+            if payload.min_price is not None and product.price < payload.min_price:
+                continue
+            if payload.max_price is not None and product.price > payload.max_price:
+                continue
+
+            seen_ids.add(item.product_id)
+            fallback.append(product)
+
+        return fallback
 
     def _score_product(self, product: Product, query: str) -> float:
         score = product.rating * 20 + product.popularity * 0.5

@@ -1,4 +1,5 @@
 from datetime import datetime, timezone
+import logging
 
 from sqlalchemy.orm import Session
 
@@ -6,6 +7,9 @@ from app.models.chat import ChatMessage, ChatSession
 from app.schemas.chat import ChatRequest, ChatResponse
 from app.schemas.product import ProductRead
 from app.services.langgraph_agent import LangGraphRetailAgent
+
+
+logger = logging.getLogger(__name__)
 
 
 class ChatService:
@@ -34,6 +38,14 @@ class ChatService:
 
         self._store_message(session.id, "user", payload.message)
         self._store_message(session.id, "assistant", reply)
+
+        logger.info(
+            "chat_completed session_id=%s source_count=%s source_ids=%s suggested_products=%s",
+            session.id,
+            len(sources),
+            sources,
+            [product.id for product in suggested_products],
+        )
 
         return ChatResponse(
             session_id=session.id,
