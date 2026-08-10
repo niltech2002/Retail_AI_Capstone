@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-from services.ai_service import customer_insights
+from services.customer_insights_service import customer_insights
 import matplotlib.pyplot as plt
  
  

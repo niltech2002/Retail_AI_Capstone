@@ -9,6 +9,7 @@ import pandas as pd
  
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
+from services.rag_service import generate_recommendation
  
 # ==========================================================
 # Load Product Catalog
@@ -55,8 +56,8 @@ if not products.empty:
     tfidf_matrix = vectorizer.fit_transform(
         products["combined_text"]
     )
- 
-# ==========================================================
+
+ # ==========================================================
 # Recommendation Function
 # ==========================================================
  
@@ -152,5 +153,33 @@ def recommend_products(
     # ----------------------------------------
     # Return Top Products
     # ----------------------------------------
+
+    top_products = filtered.head(5)
+    query=f"""
+    Product: {product}
+    Category: {category}
+    Rating: {rating}
+    Price: {price}
+    """
+
+    return generate_recommendation(query, top_products)
+
+# ==========================================
+# Retrieve One Product by Name
+# ==========================================
  
-    return filtered.head(5)
+def get_product_by_name(product_name):
+ 
+    if products.empty:
+        return None
+ 
+    result = products[
+        products["Product_Name"]
+        .str.lower()
+        .str.contains(product_name.lower(), na=False)
+    ]
+ 
+    if result.empty:
+        return None
+ 
+    return result.iloc[0]

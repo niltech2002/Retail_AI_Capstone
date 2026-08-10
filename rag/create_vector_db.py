@@ -1,4 +1,5 @@
 import os
+from dotenv import load_dotenv
 import pandas as pd
  
 from langchain_chroma import Chroma
@@ -8,19 +9,29 @@ from langchain_community.document_loaders import (
     CSVLoader,
 )
 from langchain_text_splitters import RecursiveCharacterTextSplitter
- 
-from config.settings import (
-    AZURE_OPENAI_API_KEY,
-    AZURE_OPENAI_ENDPOINT,
-    AZURE_OPENAI_API_VERSION,
-    AZURE_OPENAI_EMBEDDING_DEPLOYMENT,
-)
+
+
+load_dotenv()  # Load environment variables from .env file
+AZURE_OPENAI_API_KEY = os.getenv("AZURE_OPENAI_API_KEY")
+AZURE_OPENAI_ENDPOINT = os.getenv("AZURE_OPENAI_ENDPOINT")
+AZURE_OPENAI_API_VERSION = os.getenv("AZURE_OPENAI_API_VERSION")
+AZURE_OPENAI_EMBEDDING_DEPLOYMENT = os.getenv("AZURE_OPENAI_EMBEDDING_DEPLOYMENT")
  
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
  
 DATA_DIR = os.path.join(BASE_DIR, "data")
  
 VECTOR_DB_DIR = os.path.join(BASE_DIR, "vector_db")
+
+vector_db = Chroma(
+    persist_directory=VECTOR_DB_DIR,
+    embedding_function=AzureOpenAIEmbeddings(
+        api_key=AZURE_OPENAI_API_KEY,
+        azure_endpoint=AZURE_OPENAI_ENDPOINT,
+        api_version=AZURE_OPENAI_API_VERSION,
+        azure_deployment=AZURE_OPENAI_EMBEDDING_DEPLOYMENT,
+    ),
+)
 
 # ==========================================================
 # Azure OpenAI Embeddings
@@ -93,10 +104,10 @@ print(f"Total Chunks Created   : {len(chunks)}")
 # Delete Old Vector DB (if exists)
 # ==========================================================
  
-if os.path.exists(VECTOR_DB_DIR):
-    import shutil
-    shutil.rmtree(VECTOR_DB_DIR)
-    print("Old Vector DB deleted.")
+# if os.path.exists(VECTOR_DB_DIR):
+#     import shutil
+#     shutil.rmtree(VECTOR_DB_DIR)
+#     print(f"Deleted old vector database at: {VECTOR_DB_DIR}")
  
 # ==========================================================
 # Create Chroma Vector Database

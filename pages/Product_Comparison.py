@@ -1,5 +1,5 @@
 import streamlit as st
-from services.ai_service import compare_products
+from services.comparison_service import compare_products
  
 st.set_page_config(
     page_title="Product Comparison"

@@ -1,6 +1,6 @@
 import streamlit as st
  
-from services.ai_service import ask_ai
+from services.ask_ai_service import ask_ai
  
  
  
