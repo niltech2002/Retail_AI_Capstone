@@ -1,0 +1,57 @@
+.hero-container{
+ 
+padding:40px;
+ 
+border-radius:20px;
+ 
+background:linear-gradient(90deg,#0D6EFD,#4DABF7);
+ 
+color:white;
+ 
+margin-bottom:35px;
+ 
+}
+ 
+.hero-container h1{
+ 
+font-size:46px;
+ 
+margin-bottom:10px;
+ 
+}
+ 
+.hero-container h2{
+ 
+font-size:28px;
+ 
+margin-bottom:20px;
+ 
+}
+ 
+.hero-container p{
+ 
+font-size:18px;
+ 
+line-height:1.7;
+ 
+}
+ 
+.hero-btn{
+ 
+margin-top:25px;
+ 
+padding:12px 25px;
+ 
+background:#ff9800;
+ 
+border:none;
+ 
+border-radius:10px;
+ 
+color:white;
+ 
+font-size:17px;
+ 
+cursor:pointer;
+ 
+}

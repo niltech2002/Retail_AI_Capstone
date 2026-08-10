@@ -1,0 +1,55 @@
+[
+  {
+    "id": "faq-shipping-electronics",
+    "title": "Electronics Shipping Policy",
+    "category": "Electronics",
+    "question": "How long does delivery take for electronics orders?",
+    "answer": "Synthetic policy: Electronics orders typically ship within 24 hours and arrive in 2 to 4 business days in metro cities.",
+    "tags": ["shipping", "delivery", "electronics"]
+  },
+  {
+    "id": "faq-gaming-laptop-warranty",
+    "title": "Gaming Laptop Warranty",
+    "category": "Electronics",
+    "product_id": "prd-gaming-laptop",
+    "question": "Does the Apex Gaming Laptop include warranty support?",
+    "answer": "Synthetic policy: The Apex Gaming Laptop includes a one-year standard warranty and optional extended protection at checkout.",
+    "tags": ["warranty", "gaming", "laptop"]
+  },
+  {
+    "id": "faq-headphones-return",
+    "title": "Audio Returns",
+    "category": "Electronics",
+    "product_id": "prd-wireless-headphones",
+    "question": "Can wireless headphones be returned after opening the box?",
+    "answer": "Synthetic policy: Wireless headphones can be returned within 7 days if all accessories are included and there is no physical damage.",
+    "tags": ["returns", "headphones", "audio"]
+  },
+  {
+    "id": "faq-smartwatch-water-resistance",
+    "title": "Smartwatch Usage",
+    "category": "Electronics",
+    "product_id": "prd-smartwatch",
+    "question": "Is the FitPulse Smart Watch suitable for workouts and light rain?",
+    "answer": "Synthetic product guidance: FitPulse is positioned for fitness tracking, sweat resistance, and everyday outdoor workouts.",
+    "tags": ["smartwatch", "fitness", "usage"]
+  },
+  {
+    "id": "faq-budget-phone-camera",
+    "title": "Budget Phone Camera FAQ",
+    "category": "Electronics",
+    "product_id": "prd-budget-smartphone",
+    "question": "Is the Nova Budget Smartphone a good choice for casual photography?",
+    "answer": "Synthetic product guidance: Nova Budget Smartphone is intended for value shoppers who want a capable main camera and long battery life.",
+    "tags": ["camera", "budget phone", "photography"]
+  },
+  {
+    "id": "faq-skincare-sensitive-skin",
+    "title": "Skin Care Usage FAQ",
+    "category": "Beauty",
+    "product_id": "prd-skincare-kit",
+    "question": "Is the Glow Skin Care Kit suitable for beginners?",
+    "answer": "Synthetic product guidance: Glow Skin Care Kit is designed as a simple starter routine with cleanser, moisturizer, SPF, and serum.",
+    "tags": ["beauty", "skincare", "beginner"]
+  }
+]
